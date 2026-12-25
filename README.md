@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Read real Italian. Understand every line.</strong><br>
-  A completely free Italian reader for Android: English under every word,
+  A free Italian reader for Android with ad-free reading: English under every word,
   tap any word for meaning and grammar, your own PDF/EPUB books,
   Italian news headlines, spaced repetition and a word-of-the-day widget.
 </p>
@@ -21,8 +21,8 @@
 
 <p align="center">
   <img alt="Platform: Android" src="https://img.shields.io/badge/platform-Android-3faf4e">
-  <img alt="Price: completely free" src="https://img.shields.io/badge/price-completely%20free-ffc93c">
-  <img alt="No account, no ads" src="https://img.shields.io/badge/no%20account-no%20ads-24106b">
+  <img alt="Price: free to read" src="https://img.shields.io/badge/price-free%20to%20read-ffc93c">
+  <img alt="No account, light ads" src="https://img.shields.io/badge/no%20account-light%20ads-24106b">
   <img alt="Status: closed testing" src="https://img.shields.io/badge/status-closed%20testing-ff5fa2">
 </p>
 
@@ -74,9 +74,9 @@ a few words at a time, every day, in real texts.
 - **Parro** — a personalised parrot mascot with costume stickers and
   a different line for every moment, motivational, never judging.
 
-## Completely free, private by design
+## Free to read, private by design
 
-- No subscription, no in-app purchases, no ads, no Pro plan.
+- No subscription or Pro plan. First 7 days ad-free, reading always ad-free, then at most one light ad a day at a natural end point. Optional one-time Remove ads purchase.
 - No account. Your books, saved words and progress stay on your device.
 - Lookups are honest about what leaves the phone: a tapped word or a
   translated sentence is sent to dictionary/translation services, news
