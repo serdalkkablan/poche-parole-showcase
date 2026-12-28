@@ -76,7 +76,7 @@ a few words at a time, every day, in real texts.
 
 ## Free to read, private by design
 
-- No subscription or Pro plan. First 7 days ad-free, reading always ad-free, then at most one light ad a day at a natural end point. Optional one-time Remove ads purchase.
+- No subscription or Pro plan. First 7 days ad-free, reading always ad-free, then at most one interstitial ad a day or up to two banners a day at a natural end point, never both formats on the same day. Optional one-time Remove ads purchase.
 - No account. Your books, saved words and progress stay on your device.
 - Lookups are honest about what leaves the phone: a tapped word or a
   translated sentence is sent to dictionary/translation services, news
