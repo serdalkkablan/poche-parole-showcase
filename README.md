@@ -8,7 +8,7 @@
   <strong>Read real Italian. Understand every line.</strong><br>
   A free Italian reader for Android with ad-free reading: English under every word,
   tap any word for meaning and grammar, your own PDF/EPUB books,
-  Italian news headlines, spaced repetition and a word-of-the-day widget.
+  Italian news by category, spaced repetition and a word-of-the-day widget.
 </p>
 
 <p align="center">
@@ -40,9 +40,9 @@ a few words at a time, every day, in real texts.
 
 ## Screenshots
 
-| English under every word | Tap a word: meaning + grammar | Today's Italian headlines |
+| English under every word | Tap a word: meaning + grammar | Today's Italian news |
 |---|---|---|
-| <img src="images/screenshot-1-reader.jpg" alt="Reading Italian with English under every word" width="260"> | <img src="images/screenshot-2-tap-grammar.jpg" alt="Tap any word for meaning and grammar" width="260"> | <img src="images/screenshot-3-news.jpg" alt="Italian news headlines with English under the words" width="260"> |
+| <img src="images/screenshot-1-reader.jpg" alt="Reading Italian with English under every word" width="260"> | <img src="images/screenshot-2-tap-grammar.jpg" alt="Tap any word for meaning and grammar" width="260"> | <img src="images/screenshot-3-news.jpg" alt="Italian news by category with English under the words" width="260"> |
 
 | Your own PDF & EPUB books | Review before you forget | Word of the day widget |
 |---|---|---|
@@ -56,9 +56,9 @@ a few words at a time, every day, in real texts.
   what form it is, why it ends that way, how the verb is built.
 - **Your own library** — import PDF and EPUB books and read them with the
   same help on every line.
-- **Italian news headlines** — fresh headlines every day with English
-  under the words; tap through to the publisher for the full story.
-  Headline and source only, no scraped article text.
+- **Italian news by category** — Italia, Europa, Mondo, Finanza, Scienza, Salute, Ambiente, Cultura and Sport. English under the headline
+  words, a short explanation, and Read now opens the full text in the
+  same reader as your books. The source is shown in the reader.
 - **Stories, grammar and verbs** — graded stories, grammar lessons and
   verb conjugation inside the app.
 - **Words that stick** — save words and sentences while you read;
@@ -80,7 +80,7 @@ a few words at a time, every day, in real texts.
 - No account. Your books, saved words and progress stay on your device.
 - Lookups are honest about what leaves the phone: a tapped word or a
   translated sentence is sent to dictionary/translation services, news
-  feeds are fetched from the publishers, and the optional voice
+  is fetched from the app's news server, and the optional voice
   downloads once and then runs on-device. Details in the
   [privacy policy](https://serdalkkablan.github.io/poche-parole-landing/privacy.html).
 
@@ -97,14 +97,14 @@ flowchart LR
     end
     subgraph Services["Lookups only, no account"]
         Dict["Dictionary / translation<br/>tapped word or sentence"]
-        News["Publisher news feeds<br/>headline + source"]
+        News["News server<br/>Italian news by category"]
     end
     UI --> Store
     UI --> SRS
     SRS --> Widgets
     UI --> Voice
     UI -. "tapped word" .-> Dict
-    UI -. "fetch headlines" .-> News
+    UI -. "fetch news" .-> News
 ```
 
 | Area | Choice |
