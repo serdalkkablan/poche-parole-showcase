@@ -48,6 +48,10 @@ a few words at a time, every day, in real texts.
 |---|---|---|
 | <img src="images/screenshot-4-library.jpg" alt="Import your own PDF and EPUB books" width="260"> | <img src="images/screenshot-5-review.jpg" alt="Spaced repetition review cards" width="260"> | <img src="images/screenshot-6-widget.jpg" alt="Word of the day home screen widget with Parro" width="260"> |
 
+| Read the full news text | Translate from home |
+|---|---|
+| <img src="images/screenshot-7-read-now.jpg" alt="Read the full news text" width="260"> | <img src="images/screenshot-8-home.jpg" alt="Translate from home" width="260"> |
+
 ## Features
 
 - **Interlinear reading** — English under every Italian word, word by word
