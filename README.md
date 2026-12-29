@@ -63,8 +63,8 @@ a few words at a time, every day, in real texts.
 - **Italian news by category** — Italia, Europa, Mondo, Finanza, Scienza, Salute, Ambiente, Cultura and Sport. English under the headline
   words, a short explanation, and Read now opens the full text in the
   same reader as your books. The source is shown in the reader.
-- **Stories, grammar and verbs** — graded stories, grammar lessons and
-  verb conjugation inside the app.
+- **Stories, grammar and verbs** — graded stories, grammar in context
+  and verb forms explained while you read.
 - **Words that stick** — save words and sentences while you read;
   spaced-repetition review brings them back before you forget them.
 - **A streak that forgives** — daily streak with freeze and repair.
@@ -73,8 +73,8 @@ a few words at a time, every day, in real texts.
   not studying.
 - **Widgets** — a square Parro widget and a long word-of-the-day widget
   for the home screen.
-- **Natural Italian voice** — optional on-device voice reads sentences
-  aloud.
+- **Listen** — your phone's Italian text-to-speech voice reads
+  sentences aloud, with speed control.
 - **Parro** — a personalised parrot mascot with costume stickers and
   a different line for every moment, motivational, never judging.
 
@@ -84,8 +84,8 @@ a few words at a time, every day, in real texts.
 - No account. Your books, saved words and progress stay on your device.
 - Lookups are honest about what leaves the phone: a tapped word or a
   translated sentence is sent to dictionary/translation services, news
-  is fetched from the app's news server, and the optional voice
-  downloads once and then runs on-device. Details in the
+  is fetched from the app's news server. Listening uses your phone's
+  Italian text-to-speech voice. Details in the
   [privacy policy](https://serdalkkablan.github.io/poche-parole-landing/privacy.html).
 
 ## How it is built
@@ -97,7 +97,7 @@ flowchart LR
         Store["On-device storage<br/>books, saved words, progress, streak"]
         SRS["Spaced repetition<br/>+ daily goal rules"]
         Widgets["Home screen widgets<br/>Parro + word of the day"]
-        Voice["Optional on-device voice"]
+        Voice["Phone Italian TTS"]
     end
     subgraph Services["Lookups only, no account"]
         Dict["Dictionary / translation<br/>tapped word or sentence"]
@@ -125,6 +125,8 @@ flowchart LR
 
 Poche Parole is in closed testing on the way to Google Play. Testers get
 builds first and help shape the app.
+
+<!-- Launch day: replace the tester call to action below with the Google Play link, and update the status badge above from closed testing to the Play release. -->
 
 **Want to test it?** Visit the
 [landing page](https://serdalkkablan.github.io/poche-parole-landing/?utm_campaign=github&utm_source=showcase)
