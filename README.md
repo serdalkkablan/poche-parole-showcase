@@ -131,7 +131,7 @@ builds first and help shape the app.
 **Want to test it?** Visit the
 [landing page](https://serdalkkablan.github.io/poche-parole-landing/?utm_campaign=github&utm_source=showcase)
 and tap "Become a tester", or write to
-[serdalkablan@gmail.com](mailto:serdalkablan@gmail.com?subject=Poche%20Parole%20tester).
+[pocheparole.communication@gmail.com](mailto:pocheparole.communication@gmail.com?subject=Poche%20Parole%20tester).
 
 ## About the builder
 
