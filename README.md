@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://serdalkkablan.github.io/poche-parole-landing/?utm_campaign=github&utm_source=showcase"><strong>Visit the landing page</strong></a>
+  <a href="https://serdalkkablan.github.io/poche-parole-landing/"><strong>Visit the landing page</strong></a>
   ·
-  <a href="https://serdalkkablan.github.io/portfolio/?utm_campaign=github&utm_source=showcase">Portfolio</a>
+  <a href="https://serdalkkablan.github.io/portfolio/">Portfolio</a>
   ·
   <a href="https://www.linkedin.com/in/serdal-kablan-68b463183">LinkedIn</a>
 </p>
@@ -129,7 +129,7 @@ builds first and help shape the app.
 <!-- Launch day: replace the tester call to action below with the Google Play link, and update the status badge above from closed testing to the Play release. -->
 
 **Want to test it?** Visit the
-[landing page](https://serdalkkablan.github.io/poche-parole-landing/?utm_campaign=github&utm_source=showcase)
+[landing page](https://serdalkkablan.github.io/poche-parole-landing/)
 and tap "Become a tester", or write to
 [pocheparole.communication@gmail.com](mailto:pocheparole.communication@gmail.com?subject=Poche%20Parole%20tester).
 
@@ -139,8 +139,8 @@ Built by **Serdal Kablan**, Digital Marketing & Guest Experience
 Professional based in Capri, Italy, learning Italian toward CELI B1
 while building the tool he wished existed.
 
-- Portfolio: https://serdalkkablan.github.io/portfolio/?utm_campaign=github&utm_source=showcase
-- Landing page: https://serdalkkablan.github.io/poche-parole-landing/?utm_campaign=github&utm_source=showcase
+- Portfolio: https://serdalkkablan.github.io/portfolio/
+- Landing page: https://serdalkkablan.github.io/poche-parole-landing/
 - LinkedIn: https://www.linkedin.com/in/serdal-kablan-68b463183
 
 ## Rights
