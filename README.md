@@ -32,7 +32,7 @@
 
 ## Why I built it
 
-I am learning Italian to live and work in Italy. Textbook dialogues were
+Textbook dialogues were
 not enough, and real texts stopped me every third word. Poche Parole
 removes the stopping: the help is already on the page, exactly where you
 need it. *Poche parole* means "a few words", and that is how it teaches:
@@ -136,8 +136,7 @@ and tap "Become a tester", or write to
 ## About the builder
 
 Built by **Serdal Kablan**, Digital Marketing & Guest Experience
-Professional based in Capri, Italy, learning Italian toward CELI B1
-while building the tool he wished existed.
+Professional.
 
 - Portfolio: https://serdalkkablan.github.io/portfolio/
 - Landing page: https://serdalkkablan.github.io/poche-parole-landing/
